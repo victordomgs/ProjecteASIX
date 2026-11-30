@@ -9,6 +9,7 @@
 - [Activitat 5. Desplegament S3 - GPU A1](https://victordomgs.github.io/ProjecteASIX/p3-llms-locals/activitats/#activitat-5-desplegament-s3-gpu-a1) com a **Checkpoint**.
 - [Activitat 6. Desplegament S4 - GPU A1](https://victordomgs.github.io/ProjecteASIX/p3-llms-locals/activitats/#activitat-6-desplegament-s4-gpu-a1) com a **Checkpoint**.
 - [Activitat 7. Desplegament S5 - GPU A1](https://victordomgs.github.io/ProjecteASIX/p3-llms-locals/activitats/#activitat-7-desplegament-s5-gpu-a1) com a **Checkpoint**.
+- [Activitat 8. Introducció a tailscale](https://victordomgs.github.io/ProjecteASIX/p3-llms-locals/activitats/#activitat-8-introduccio-a-tailscale) com a **Checkpoint**.
 
 ## Rúbrica
 
