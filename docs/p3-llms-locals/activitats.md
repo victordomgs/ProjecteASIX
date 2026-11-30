@@ -94,3 +94,13 @@ En aquesta activitat hauràs de:
 - Fer còpies de seguretat de les bases de dades
 
 [:material-file-word: Descarrega l'enunciat (.docx)](fitxers/P3_Desplegament-S5_2026-27.docx){ .md-button .md-button--primary download="P3_Desplegament-S5_2026-27.docx" }
+
+## Activitat 8. Introducció a Tailscale
+
+**Objectius:**
+
+1.  Simular tres ubicacions separades bloquejant el trànsit de la LAN amb el tallafoc de Windows.
+2.  Crear un tailnet i registrar-hi dispositius amb claus d'autenticació i etiquetes.
+3.  Aplicar el principi de mínim privilegi amb ACLs.
+
+[:material-file-word: Descarrega l'enunciat (.docx)](fitxers/P3_Extra_tailscale_2026-27.docx){ .md-button .md-button--primary download="P3_Extra_tailscale_2026-27.docx" }
