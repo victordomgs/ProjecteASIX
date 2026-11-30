@@ -32,3 +32,4 @@
 | 9 | [Activitat 5. Desplegament S3 - GPU A1](activitats.md) | 3 | Maquinari GPU A1 |
 | 10 | [Activitat 6. Desplegament S4 - GPU A1](activitats.md) | 3 | Maquinari GPU A1 |
 | 11 | [Activitat 7. Desplegament S5 - GPU A1](activitats.md) | 3 | Maquinari GPU A1 |
+| 12 | [Activitat 8. Introducció a tailscale](activitats.md) | 1 | Maquinari 1.5 |
