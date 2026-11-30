@@ -92,11 +92,11 @@ Aquest bloc equival al **15 % de la nota final del mòdul de Projecte (M0379)** 
 |---|---|---|
 | P0 · Introducció a la IA | No avaluable | — |
 | P1 · Prompt engineering | No avaluable | — |
-| P2 · Agents amb OpenClaw | 20 % | 3 % |
-| P3 · LLMs locals | 20 % | 3 % |
-| P4 · BBDD vectorials | 20 % | 3 % |
-| P5 · Anàlisi de logs amb LLM | 20 % | 3 % |
-| P6 · ML al cloud (AzureML) | 20 % | 3 % |
+| P2 · Agents amb OpenClaw | Checkpoint | 3 % |
+| P3 · LLMs locals | Checkpoint | 3 % |
+| P4 · BBDD vectorials | Checkpoint | 3 % |
+| P5 · Anàlisi de logs amb LLM | Checkpoint | 3 % |
+| P6 · ML al cloud (AzureML) | Checkpoint | 3 % |
 | **Total** | **100 %** | **15 %** |
 
 Els criteris i la rúbrica de cada projecte es detallen a la seva pàgina d'avaluació.
