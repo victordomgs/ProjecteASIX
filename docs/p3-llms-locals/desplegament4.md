@@ -83,7 +83,8 @@ L'allotja Tailscale (o un mateix, amb **Headscale**). Les seves funcions són:
 
 Els nodes mantenen una connexió oberta amb el servidor, de manera que els canvis es propaguen en segons.
 
-> **Important:** si el servidor de coordinació cau, les connexions ja establertes **continuen funcionant**, perquè els nodes ja tenen les claus dels seus parells. El que no es pot fer és afegir nodes nous ni aplicar canvis.
+!!! important "Important!"
+    Si el servidor de coordinació cau, les connexions ja establertes **continuen funcionant**, perquè els nodes ja tenen les claus dels seus parells. El que no es pot fer és afegir nodes nous ni aplicar canvis.
 
 **Per què el rang `100.64.0.0/10`?** És el rang reservat per a **CGNAT** (RFC 6598). Es tria perquè gairebé mai coincideix amb les xarxes privades habituals (`192.168.0.0/16`, `10.0.0.0/8`, `172.16.0.0/12`) de les llars i les empreses, i així s'eviten conflictes de rutes.
 
