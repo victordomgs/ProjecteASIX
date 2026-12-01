@@ -14,8 +14,6 @@ Les seves característiques principals són:
 - L'autenticació es delega en proveïdors d'identitat existents (Google, Microsoft, GitHub, Okta, OIDC…).
 - Funciona a Linux, Windows, macOS, iOS, Android, FreeBSD i molts NAS.
 
----
-
 ## VPN tradicional vs VPN en malla
 
 ### VPN tradicional (en estrella)
@@ -40,8 +38,6 @@ En una VPN en malla, cada node pot establir un túnel **directe** amb qualsevol 
 | Escala millor | Amb N nodes hi pot haver fins a N·(N−1)/2 túnels |
 
 Tailscale resol els inconvenients de la malla automatitzant la gestió de claus i el pas a través de NAT.
-
----
 
 ## Arquitectura: pla de control i pla de dades
 
@@ -72,8 +68,6 @@ flowchart TB
 - **Pla de dades:** és per on viatja el trànsit real, xifrat de punta a punta.
 
 Aquesta separació és clau: **el servidor de coordinació no veu mai el contingut del trànsit**.
-
----
 
 ## Components
 
@@ -131,8 +125,6 @@ DERP funciona sobre **HTTPS (TCP 443)**, cosa que li permet travessar gairebé q
 
 També existeixen els **peer relays**, que permeten que un node propi del tailnet faci de relé per a altres nodes quan la connexió directa no és possible.
 
----
-
 ## Travessar el NAT (*NAT traversal*)
 
 La majoria de dispositius són darrere d'un router amb NAT i d'un tallafoc que bloqueja les connexions entrants. Tailscale aconsegueix connexions directes amb aquestes tècniques:
@@ -153,8 +145,6 @@ tailscale ping <node>
 # pong from node (100.x.y.z) via DERP(mad)          → per relé
 ```
 
----
-
 ## Claus i seguretat
 
 | Clau | Funció |
@@ -174,8 +164,6 @@ Tailscale segueix els principis de **confiança zero**:
 - Cap dispositiu és de confiança pel simple fet d'estar en una xarxa concreta.
 - Cada connexió s'autentica amb la identitat del dispositiu i de l'usuari.
 - L'accés es concedeix amb el **mínim privilegi** necessari, mitjançant ACLs.
-
----
 
 ## Polítiques d'accés (ACLs)
 
@@ -230,8 +218,6 @@ Les polítiques es defineixen en un fitxer en format **HuJSON** (JSON amb coment
   {"src": ["group:admins"], "dst": ["*"], "ip": ["*"]}
 ]
 ```
-
----
 
 ## Funcionalitats principals
 
@@ -291,8 +277,6 @@ Funnel s'ha de fer servir amb precaució, perquè qualsevol persona d'Internet p
 - **Claus de preautenticació (*auth keys*):** permeten registrar nodes sense intervenció interactiva (servidors, contenidors, automatització).
 - **Ephemeral nodes:** nodes que s'eliminen automàticament quan es desconnecten (útils en CI/CD i contenidors).
 
----
-
 ## Funcionament pas a pas d'una connexió
 
 Exemple: un portàtil (A) es connecta per SSH a un servidor (B).
@@ -304,8 +288,6 @@ Exemple: un portàtil (A) es connecta per SSH a un servidor (B).
 5. Si encara no hi ha ruta directa, el paquet surt pel DERP més proper mentre es fa el *hole punching*.
 6. Quan es troba una ruta UDP directa, el trànsit hi passa de manera transparent.
 7. B rep el paquet, el desxifra, comprova que A té permís segons les ACLs i el lliura al servei SSH.
-
----
 
 ## Ordres bàsiques
 
