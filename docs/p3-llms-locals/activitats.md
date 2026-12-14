@@ -95,7 +95,13 @@ En aquesta activitat hauràs de:
 
 [:material-file-word: Descarrega l'enunciat (.docx)](fitxers/P3_Desplegament-S5_2026-27.docx){ .md-button .md-button--primary download="P3_Desplegament-S5_2026-27.docx" }
 
-## Activitat 8. Introducció a Tailscale
+## Activitat 8. Desplegament S6 - GPU A1
+
+**Objectiu:** provar si podem operar un codificador de visió. 
+
+[:material-file-word: Descarrega l'enunciat (.docx)](fitxers/P3_Desplegament-S6_2026-27.docx){ .md-button .md-button--primary download="P3_Desplegament-S6_2026-27.docx" }
+
+## Activitat 9. Introducció a Tailscale
 
 **Objectius:**
 
